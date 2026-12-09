@@ -1,7 +1,6 @@
 # SunPower PVS
 
-**Unofficial** integration, not affiliated with SunPower nor SunStrong
-Management. It reads a **SunPower PVS5 or PVS6** monitoring gateway through
+**Unofficial** integration. SunPower and its logo are trademarks of SunPower Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SunPower Inc. nor by SunStrong Management. It reads a **SunPower PVS5 or PVS6** monitoring gateway through
 the **local API** SunStrong published in 2025 (varserver, HTTPS on your home
 network), no cloud. **Read-only**: it only reads, nothing is ever written to
 the PVS.

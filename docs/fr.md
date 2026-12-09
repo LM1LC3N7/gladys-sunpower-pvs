@@ -1,7 +1,6 @@
 # PVS SunPower
 
-Intégration **non officielle**, sans lien avec SunPower ni SunStrong
-Management. Elle lit une passerelle de supervision **SunPower PVS5 ou PVS6**
+Intégration **non officielle**. SunPower et son logo sont des marques de SunPower Inc. Cette intégration est non officielle, sans lien avec SunPower Inc. ni avec SunStrong Management, et non approuvée par elles. Elle lit une passerelle de supervision **SunPower PVS5 ou PVS6**
 par l'**API locale** publiée par SunStrong en 2025 (varserver, HTTPS sur
 votre réseau domestique), sans cloud. **Lecture seule** : elle ne fait que
 lire, rien n'est jamais écrit dans la PVS.

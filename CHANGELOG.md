@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: SunPower and its logo are trademarks of SunPower Inc. (no logo on the cover: its trademark rules require express permission)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

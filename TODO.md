@@ -64,6 +64,7 @@
   few seconds, above all on SunVault systems.
 - The `cache=` feature of the API is not used (a cache lost at a reboot of
   the PVS could answer empty).
+- Official logo (rule of Louis 2026-12-05): forbidden. https://us.sunpower.com/trademarks: express permission required to use SunPower trademarks and logos. Owner read there: SunPower Inc. (formerly Complete Solaria, Inc.). Mention only.
 
 ## Later
 

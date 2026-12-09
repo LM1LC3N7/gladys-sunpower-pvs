@@ -57,3 +57,7 @@ SOFTWARE.
 gladys-p1-monitor, gladys-ecodevices and gladys-openems, `src/pvs/http.js`
 and the parsers of `src/config.js` from gladys-airos: same author, same
 license (Apache-2.0).
+
+## Trademarks
+
+SunPower and its logo are trademarks of SunPower Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SunPower Inc. nor by SunStrong Management.

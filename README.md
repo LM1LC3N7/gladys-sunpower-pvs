@@ -3,7 +3,7 @@
 Unofficial [Gladys Assistant](https://gladysassistant.com) integration for the
 **SunPower PVS5 / PVS6** monitoring gateways, read through the local
 varserver API SunStrong Management published (HTTPS on the LAN), no cloud.
-Not affiliated with SunPower nor SunStrong Management.
+SunPower and its logo are trademarks of SunPower Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SunPower Inc. nor by SunStrong Management.
 
 **Never tested with a real PVS**: built from SunStrong's "LocalAPI" document,
 its public variable lists and the logic of
