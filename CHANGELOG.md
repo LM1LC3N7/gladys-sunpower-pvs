@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: SunPower and its logo are trademarks of SunPower Inc. (no logo on the cover: its trademark rules require express permission)
@@ -34,6 +36,7 @@ the notes of the version's GitHub Release.
   clicks), identity of the PVS checked at every read, samples published once
   and never stale, at most 250 states a minute, test button. Read-only.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sunpower-pvs/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sunpower-pvs/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-sunpower-pvs/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sunpower-pvs/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sunpower-pvs/releases/tag/v0.1.1
